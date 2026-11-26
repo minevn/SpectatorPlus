@@ -25,6 +25,7 @@
     "ScreenManagerMixin",
     "SpectatorGuiAccessor",
     "SpectatorMenuAccessor",
+    "VitrailHandDrawMixin",
     "screen.AbstractContainerMenuMixin",
     "screen.AbstractContainerScreenMixin",
     "screen.AbstractRecipeBookScreenAccessor",
